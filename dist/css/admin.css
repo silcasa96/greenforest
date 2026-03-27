@@ -1,0 +1,27 @@
+body {
+  font-family: "Geom", sans-serif;
+  background-color: #fbfbf1;
+}
+
+.border-radius-1 {
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    border-radius: 15px;
+}
+
+.section1 {
+    background-color: #235347;
+}
+
+.insection {
+    color: #235347;
+}
+
+.top50 {
+    position: relative;
+    top: 50%;
+}
+
+.section2 {
+    padding-top: 30px;
+}
